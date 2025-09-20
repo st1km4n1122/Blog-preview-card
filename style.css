@@ -1,0 +1,55 @@
+body {
+    background-color: rgb(228, 208, 96);
+    display: grid;
+    justify-items: center;
+    font-family: "Figtree-Medium", sans-serif;
+}
+
+
+/*.figtree-<uniquifier> {
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}*/
+
+.holder {
+    margin-top: 150px;
+    background-color: white;
+    padding: 20px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 15px;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    width: 350px;
+    box-shadow: black 10px 10px;
+}
+
+.head-image {
+    padding-right: 0px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.learn-btn {
+    border-style: none;
+    background-color: rgb(228, 208, 96);
+    width: 72px;
+    border-radius: 3px;
+    font-weight: bolder;
+    padding: 5px;
+}
+
+.avatar {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.icon {
+    margin-right: 10px;
+    width: 40px;
+}
